@@ -1,0 +1,176 @@
+@charset "UTF-8";
+
+/* --ページ全体の基本設定-- */
+body {
+    background-color: #faf8f5; 
+    color: #333;           
+    font-family: "Yu Gothic", "游ゴシック", sans-serif; 
+    line-height: 1.8;  
+    margin: 0;
+    padding: 0;
+}
+
+/* --テキストやセクションの中央揃え-- */
+section {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+/* --ヘッダーのデザイン-- */
+header {
+    background-color: #3b674c; /* 背景色（深緑） */
+    color: #ffffff;           
+    text-align: center;        
+    padding: 40px 20px;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+    font-size: 2rem;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-style: italic;
+    font-size: 0.9rem;
+    margin-bottom: 20px;
+}
+
+/* --ナビゲーション-- */
+header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center; 
+    gap: 20px;               /* リンク同士の間隔 */
+}
+
+header nav a {
+    color: #ffffff;
+    text-decoration: none;   
+    font-weight: bold;
+    transition: color 0.3s;  
+}
+
+/* ホバー時に色が変わる設定 */
+header nav a:hover {
+    color: #a3c9a8;          /* 薄い緑色に変化 */
+}
+
+/* --各セクション-- */
+h2 {
+    font-size: 1.5rem;
+    color: #3b674c;
+    display: inline-block;
+    border-bottom: 2px solid #3b674c;
+    padding-bottom: 5px;
+    margin-bottom: 30px;
+}
+
+/* --画像の角丸設定-- */
+img {
+    border-radius: 8px; 
+    max-width: 100%;
+    height: auto;
+}
+
+/* --メニュー 一覧-- */
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* --カード風のデザイン-- */
+.menu-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    width: 240px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); 
+    transition: transform 0.3s, box-shadow 0.3s; 
+    text-align: center;
+}
+
+/* --hover時に少し浮き上がる-- */
+.menu-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); 
+}
+
+.menu-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover; 
+    border-radius: 6px;
+}
+
+/* --フォーム見た目-- */
+#contact form {
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: left; 
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* --入力欄とボタン-- */
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+}
+
+.form-group textarea {
+    height: 120px;
+    resize: vertical; 
+}
+
+/* 送信ボタンのデザイン */
+.submit-btn {
+    width: 100%; 
+    background-color: #3b674c; 
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* --ボタンのホバー時に少し濃くなる設定-- */
+.submit-btn:hover {
+    background-color: #284935; 
+}
+
+/* --フッターデザイン-- */
+footer {
+    background-color: #284935; 
+    color: #ffffff;           
+    text-align: center;        
+    padding: 20px;
+    margin-top: 80px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.85rem;
+}
